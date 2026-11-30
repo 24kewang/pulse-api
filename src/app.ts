@@ -6,7 +6,6 @@ import { ErrorHandler } from "./middleware/error-handler";
 import eventsRouter from "./services/events/events-router";
 import pastEventsRouter from "./services/past-events/past-events-router";
 import teamRouter from "./services/team/team-router";
-
 import sponsorsRouter from "./services/sponsors/sponsors-router";
 import { DOCS_PAGE } from "./common/docs-page";
 
