@@ -6,7 +6,7 @@ export function toSponsor(row: SponsorRow): Sponsor {
     return {
         id: row.id,
         name: row.name,
-        logoUrl: row.logo_url,
+        logoUrl: row.logo_path,
         websiteUrl: row.website_url,
         description: row.description,
         year: row.year,
